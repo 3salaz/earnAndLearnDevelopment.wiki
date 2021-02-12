@@ -4,5 +4,5 @@
 
 ***
 
-#### Web Developer : Erik Salazar | hello@3salaz.com
+#### Web Developer : Erik Salazar | 3salaz.dev@gmail.com
 #### Designer : Kai Nyame | kainyame@gmail.com
